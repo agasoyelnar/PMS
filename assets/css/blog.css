@@ -1,0 +1,351 @@
+.pms-insights-section {
+    padding: 80px 0;
+    background-color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+  }
+  
+  .pms-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  
+  .pms-section-header {
+    text-align: center;
+    margin-bottom: 60px;
+  }
+  
+  .pms-section-header h2 {
+    font-size: 36px;
+    font-weight: 800;
+    color: #1a1a1a;
+    margin-bottom: 15px;
+  }
+  
+  .pms-text-cyan { color: #008ba3; }
+  
+  .pms-section-header p {
+    color: #666;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  
+  .pms-featured-label {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    color: #1a1a1a;
+  }
+  
+  .pms-featured-card {
+    display: flex;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+    border: 1px solid #f0f0f0;
+  }
+  
+  .pms-card-image {
+    flex: 1;
+    position: relative;
+    min-height: 350px;
+  }
+  
+  .pms-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  .pms-badge {
+    position: absolute;
+    top: 20px;
+    left: 90px;
+    background: #008ba3;
+    color: #fff;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  
+  .pms-card-content {
+    flex: 1.2;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  
+  .pms-article-title {
+    font-size: 26px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 20px;
+    line-height: 1.3;
+  }
+  
+  .pms-article-excerpt {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+  }
+  
+  .pms-article-meta {
+    display: flex;
+    gap: 20px;
+    font-size: 13px;
+    color: #999;
+    margin-bottom: 40px;
+  }
+  
+  .pms-btn-article {
+    display: inline-flex;
+    align-items: center;
+    background: #008ba3;
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 14px;
+    width: fit-content;
+    transition: background 0.3s;
+  }
+  
+  .pms-btn-article:hover {
+    background: #006e81;
+  }
+  
+  .pms-plus {
+    margin-left: 10px;
+    font-size: 18px;
+  }
+  
+  @media (max-width: 900px) {
+    .pms-featured-card {
+      flex-direction: column;
+    }
+    .pms-card-content {
+      padding: 30px;
+    }
+  }
+  /* ====== */
+  .pms-insights-grid {
+    padding: 80px 0;
+    background-color: #fff;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+  }
+  
+  .pms-ins-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  
+  .pms-ins-wrapper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+  }
+  
+  .pms-ins-card {
+    background: #fff;
+    border: 1px solid #f0f0f0;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .pms-ins-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.07);
+  }
+  
+  .pms-ins-img {
+    position: relative;
+    height: 200px;
+  }
+  
+  .pms-ins-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  .pms-ins-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #008ba3;
+    color: #fff;
+    padding: 5px 12px;
+    font-size: 11px;
+    font-weight: 600;
+    border-radius: 4px;
+  }
+  
+  .pms-ins-body {
+    padding: 25px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .pms-ins-body h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+    line-height: 1.4;
+    color: #1a1a1a;
+  }
+  
+  .pms-ins-body p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 20px;
+    line-height: 1.6;
+  }
+  
+  .pms-ins-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    color: #999;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #f9f9f9;
+  }
+  
+  .pms-ins-tags {
+    margin-bottom: 25px;
+  }
+  
+  .pms-ins-tags span {
+    font-size: 11px;
+    color: #008ba3;
+    margin-right: 8px;
+    background: #f0fbfc;
+    padding: 2px 8px;
+    border-radius: 4px;
+  }
+  
+  .pms-ins-btn {
+    margin-top: auto;
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    color: #008ba3;
+    border: 1px solid #008ba3;
+    padding: 10px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 13px;
+    transition: all 0.3s ease;
+  }
+  
+  .pms-ins-btn:hover {
+    background: #008ba3;
+    color: #fff;
+  }
+  
+  .pms-ins-arrow {
+    display: inline-block;
+    margin-left: 5px;
+    transition: transform 0.3s ease;
+  }
+  
+  .pms-ins-btn:hover .pms-ins-arrow {
+    transform: translateX(5px);
+  }
+  
+  @media (max-width: 992px) {
+    .pms-ins-wrapper { grid-template-columns: repeat(2, 1fr); }
+  }
+  
+  @media (max-width: 650px) {
+    .pms-ins-wrapper { grid-template-columns: 1fr; }
+  }
+  /* ====== */
+  
+  .pms-newsletter {
+    background-color: #008ba3;
+    padding: 80px 0;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    color: #ffffff;
+  }
+  
+  .pms-newsletter-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  
+  .pms-newsletter-title {
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 15px;
+  }
+  
+  .pms-newsletter-desc {
+    font-size: 16px;
+    max-width: 650px;
+    margin: 0 auto 35px;
+    line-height: 1.5;
+    opacity: 0.9;
+  }
+  
+  .pms-newsletter-form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    max-width: 500px;
+    margin: 0 auto;
+  }
+  
+  .pms-newsletter-input {
+    flex: 1;
+    padding: 12px 20px;
+    border-radius: 6px;
+    border: none;
+    font-size: 14px;
+    outline: none;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+  }
+  
+  .pms-newsletter-input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+  }
+  
+  .pms-newsletter-btn {
+    background-color: #ffffff;
+    color: #008ba3;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .pms-newsletter-btn:hover {
+    background-color: #f0f0f0;
+    transform: translateY(-2px);
+  }
+  
+  @media (max-width: 600px) {
+    .pms-newsletter-form {
+      flex-direction: column;
+    }
+    .pms-newsletter-btn {
+      width: 100%;
+    }
+  }
+  

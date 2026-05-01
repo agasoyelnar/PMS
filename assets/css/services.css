@@ -1,0 +1,347 @@
+.pms-srv-intro {
+    padding: 0 0 40px;
+    background-color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+  }
+  
+  .pms-srv-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  
+  .pms-srv-title {
+    font-size: 36px;
+    font-weight: 800;
+    color: #1a1a1a;
+    margin-bottom: 20px;
+    letter-spacing: -0.5px;
+  }
+  
+  .pms-srv-cyan {
+    color: #008ba3;
+  }
+  
+  .pms-srv-subtitle {
+    font-size: 16px;
+    color: #666;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+  }
+  
+  @media (max-width: 768px) {
+    .pms-srv-title {
+      font-size: 28px;
+    }
+    .pms-srv-subtitle {
+      font-size: 14px;
+      padding: 0 10px;
+    }
+  }
+  
+.pms-srv-section {
+    padding: 80px 0;
+    background-color: #fff;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+  }
+  
+  .pms-srv-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  
+  .pms-srv-header {
+    text-align: center;
+    margin-bottom: 60px;
+  }
+  
+  .pms-srv-header h2 {
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 15px;
+  }
+  
+  .pms-srv-cyan { color: #008ba3; }
+  
+  .pms-srv-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+  
+  .pms-srv-card {
+    background: #fff;
+    border: 1px solid #f0f0f0;
+    border-radius: 12px;
+    padding: 40px;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .pms-srv-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+  }
+  
+  .pms-srv-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    margin-bottom: 25px;
+  }
+  
+  .icon-cyan { background: #e0f7fa; color: #008ba3; }
+  .icon-orange { background: #fff3e0; color: #ef6c00; }
+  .icon-blue { background: #e3f2fd; color: #1565c0; }
+  .icon-gold { background: #fffde7; color: #f9a825; }
+  
+  .pms-srv-features {
+    margin: 25px 0;
+    flex-grow: 1;
+  }
+  
+  .pms-srv-features ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .pms-srv-features li {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px;
+    padding-left: 20px;
+    position: relative;
+  }
+  
+  .pms-srv-features li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #008ba3;
+  }
+  
+  .pms-srv-footer {
+    margin-top: 30px;
+    padding-top: 25px;
+    border-top: 1px solid #f0f0f0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .pms-srv-meta {
+    display: flex;
+    flex-direction: column;
+    font-size: 12px;
+    color: #888;
+    gap: 4px;
+  }
+  
+  .pms-srv-btn {
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 10px 22px;
+    border-radius: 6px;
+    border: 1px solid;
+    transition: all 0.3s ease;
+  }
+  
+  .btn-cyan { color: #008ba3; border-color: #008ba3; }
+  .btn-cyan:hover { background: #008ba3; color: #fff; }
+  
+  .btn-orange { color: #ef6c00; border-color: #ef6c00; }
+  .btn-orange:hover { background: #ef6c00; color: #fff; }
+  
+  .btn-blue { color: #1565c0; border-color: #1565c0; }
+  .btn-blue:hover { background: #1565c0; color: #fff; }
+  
+  .btn-gold { color: #f9a825; border-color: #f9a825; }
+  .btn-gold:hover { background: #f9a825; color: #fff; }
+  
+  @media (max-width: 900px) {
+    .pms-srv-grid { grid-template-columns: 1fr; }
+  }
+  /* ====== */
+  .pms-why-section, .pms-process-section {
+    padding: 50px 0;
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+    background-color: #fff;
+  }
+  
+  .pms-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  
+  .pms-section-header h2 {
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 15px;
+  }
+  
+  .pms-section-header p {
+    color: #666;
+    margin-bottom: 60px;
+  }
+  
+  /* Why Choose Us Cards */
+  .pms-why-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+  }
+  
+  .pms-why-card {
+    border-radius: 15px;
+    background: #fff;
+    border: 1px solid #f0f0f0;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+    transition: transform 0.3s ease;
+  }
+  
+  .pms-why-card:hover {
+    transform: translateY(-10px);
+  }
+  
+  .pms-why-icon {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #008ba3;
+  }
+  
+  /* Our Process Steps */
+  .pms-process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+  }
+  
+  .pms-process-item {
+    position: relative;
+  }
+  
+  .pms-process-step {
+    width: 45px;
+    height: 45px;
+    background-color: #008ba3;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 25px;
+    font-weight: bold;
+    font-size: 18px;
+  }
+  
+  .pms-process-item h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+  }
+  
+  .pms-process-item p {
+    font-size: 14px;
+    color: #777;
+    line-height: 1.6;
+  }
+  
+  @media (max-width: 992px) {
+    .pms-why-grid, .pms-process-grid {
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+  }
+  
+  .pms-cta-v2 {
+    background-color: #008ba3;
+    padding: 60px 0;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #ffffff;
+  }
+  
+  .pms-cta-v2-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  
+  .pms-cta-v2-title {
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 12px;
+  }
+  
+  .pms-cta-v2-text {
+    font-size: 15px;
+    margin-bottom: 30px;
+    opacity: 0.9;
+  }
+  
+  .pms-cta-v2-btns {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    align-items: center;
+  }
+  
+  .pms-cta-v2-btn-white {
+    background-color: #ffffff;
+    color: #008ba3;
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    transition: background-color 0.3s ease;
+  }
+  
+  .pms-cta-v2-btn-white:hover {
+    background-color: #f0f0f0;
+  }
+  
+  .pms-cta-v2-arrow {
+    margin-left: 8px;
+    font-size: 18px;
+    line-height: 0;
+  }
+  
+  .pms-cta-v2-btn-outline {
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.3s ease;
+  }
+  
+  .pms-cta-v2-btn-outline:hover {
+    background-color: #ffffff;
+    color: #008ba3;
+  }
+  
+  @media (max-width: 600px) {
+    .pms-cta-v2-btns {
+      flex-direction: column;
+    }
+    .pms-cta-v2-btn-white, .pms-cta-v2-btn-outline {
+      width: 100%;
+      max-width: 250px;
+    }
+  }
+  
